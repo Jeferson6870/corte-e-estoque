@@ -1,5 +1,15 @@
 <!DOCTYPE html>
-<html lang="pt-BR" style="--primary: #ea580c; --primary-dark: #c2410c;"><head><script data-bard-client-injected="true">
+<html lang="pt-BR" style="--primary: #ea580c; --primary-dark: #c2410c;"><head>
+  <link rel="icon" type="image/png" href="icone.png">
+<link rel="apple-touch-icon" href="icone.png">
+<link rel="manifest" href="manifest.json">
+<script>
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('sw.js');
+  }
+</script>
+
+  <script data-bard-client-injected="true">
   document.addEventListener('input', (event) => {
     if (event.target && (event.target.isContentEditable || event.target.hasAttribute('contenteditable'))) {
       const clonedDoc = document.cloneNode(true);
