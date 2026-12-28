@@ -1,0 +1,16 @@
+{
+  "name": "Plano de Corte e Estoque 2.0",
+  "short_name": "Corte e Estoque",
+  "description": "Sistema de plano de corte e controle de estoque para serralheria e metalurgia",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#1a1d20",
+  "theme_color": "#d92b2b",
+  "icons": [
+    {
+      "src": "icone.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
